@@ -511,9 +511,6 @@ body {
 }
 
 .product-card-link {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
   color: #000000;
   text-decoration: none;
 }
@@ -530,14 +527,12 @@ body {
   line-height: 28px;
   font-weight: 700;
   padding: 0;
-  margin: 0;
+  margin: 0 0 auto;
 }
 
 .hotel-card-info {
-  display: flex;
-  justify-content: space-between;
   padding: 0;
-  margin: auto 0 0;
+  margin: 0;
 }
 
 .hotel-card-type {
@@ -546,13 +541,15 @@ body {
 }
 
 .hotel-card-price {
+  text-align: right;
   font-size: 18px;
   line-height: 21px;
 }
 
-.product-card-actions {
-  display: flex;
-  justify-content: space-between;
+.product-card-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
 .product-card-button {
@@ -566,7 +563,6 @@ body {
   text-align: center;
   background-color: #756157;
   text-decoration: none;
-  width: 140px;
   padding: 8px 0;
 }
 
@@ -580,7 +576,6 @@ body {
   border: none;
   text-align: center;
   background-color: #82b3d3;
-  width: 140px;
   padding: 8px 0;
 }
 
@@ -588,20 +583,14 @@ body {
   background-color: #7db54f;
 }
 
-.product-card-rating {
-  display: flex;
-  justify-content: space-between;
-}
-
 .rating-value {
+  grid-column: 2;
   font-size: 16px;
   line-height: 20px;
   text-transform: uppercase;
   background-color: #f2f2f2;
-  width: 140px;
   padding: 9px 0 8px;
   text-align: center;
-  margin-left: auto;
 }
 
 .pagination {
