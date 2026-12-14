@@ -495,6 +495,7 @@ body {
 
 .breadcrumbs-item {
   display: flex;
+  gap: 10px;
   align-items: center;
   font-size: 16px;
   line-height: 21px;
@@ -512,7 +513,7 @@ body {
 
 .breadcrumbs-link-home {
   display: block;
-  min-width: 23px;
+  min-width: 13px;
   min-height: 21px;
   background-image: url("../images/icon/breadcrumbs/home.svg");
   background-position: left center;
@@ -1359,6 +1360,12 @@ body {
   align-items: center;
 }
 
+.modal-date-row label {
+  grid-row: span 2;
+  align-self: start;
+  margin-top: 12px;
+}
+
 .modal-date-field {
   font-size: 18px;
   line-height: 24px;
@@ -1413,6 +1420,15 @@ body {
   font-weight: 700;
 }
 
+.modal-guest-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.modal-guest-group:has(.tooltip) .modal-guest-label {
+  flex: 0 0 49px;
+}
+
 .modal-guest-counter {
   display: flex;
   width: 110px;
@@ -1420,6 +1436,7 @@ body {
   border-radius: 4px;
   background-color: #f2f2f2;
   margin-left: auto;
+  flex-shrink: 0;
 }
 
 .modal-guest-button {
@@ -1445,6 +1462,10 @@ body {
 
 .modal-guest-button:hover::before {
   background-color: #000000;
+}
+
+.modal-guest-button:focus-visible {
+  outline: none;
 }
 
 .modal-guest-button:focus-visible::after {
@@ -1517,6 +1538,7 @@ body {
 .tooltip {
   position: relative;
   margin-left: 10px;
+  flex-shrink: 0;
 }
 
 .tooltip-toggle {
