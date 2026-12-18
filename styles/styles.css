@@ -307,7 +307,7 @@ body {
 .advantages-item {
   display: flex;
   flex-direction: column;
-  background-color: #83b3d31f;
+  background-color: rgba(131, 179, 211, 0.12);
   min-height: 385px;
   justify-content: center;
   overflow-wrap: break-word;
@@ -333,7 +333,7 @@ body {
 }
 
 .advantages-item-accent {
-  background-color: #83b3d333;
+  background-color: rgba(131, 179, 211, 0.2);
 }
 
 .advantages-title {
@@ -398,7 +398,7 @@ body {
 
 .recommendations-item {
   width: 400px;
-  background-color: #83b3d31f;
+  background-color: rgba(131, 179, 211, 0.12);
   padding: 183px 85px 81px;
   background-repeat: no-repeat;
   background-position: center 81px;
@@ -714,7 +714,7 @@ body {
 
 .range-toggle:active:not(:disabled) {
   outline: solid 2px #83b3d3;
-  box-shadow: 0 7px 15px 0 rgba(0, 0, 0, 0.40);
+  box-shadow: 0 7px 15px 0 rgba(0, 0, 0, 0.4);
 }
 
 .range-toggle:disabled {
@@ -808,6 +808,7 @@ body {
   background-image: url("../images/icon/down-arrow.svg");
   background-position: right 20px center;
   background-repeat: no-repeat;
+  background-color: #ffffff;
 }
 
 .select-control:hover {
@@ -1414,7 +1415,8 @@ body {
   align-items: center;
 }
 
-.modal-date-row label, .modal-guest-label {
+.modal-date-row label,
+.modal-guest-label {
   font-size: 20px;
   line-height: 24px;
   font-weight: 700;
@@ -1570,6 +1572,7 @@ body {
   display: none;
   z-index: 1;
 }
+
 .tooltip:hover .tooltip-text,
 .tooltip:focus-within .tooltip-text {
   display: block;
